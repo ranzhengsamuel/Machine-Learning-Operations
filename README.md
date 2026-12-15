@@ -1,4 +1,8 @@
-# Machine-Learning-Operations
-This is the repo for the course STT890 MLOps.
-I used 2 models for predicting y. First, I used 1 variable, the highest correlated variable x4 to build a linear model. That model only achieved an R^2 score of 0.275. Then, I used 2 variables -- x4 and x2. This time, the model achieved an R^2 score of 0.513.
-Then, I split both model into train/test split using 80/20 as a ratio. both the train and test results are not much different from the original linear model, for both models. 
+# Predict-the-next-MVP-for-the-NBA
+
+We are interested in the NBA world. We watch the NBA a lot and each year, 
+apart from who is the champion, we also care about who wins the MVP for that 
+season. Last year it was SGA, and a lot of people were mad because not many 
+people think he deserves the championship. This is what drives us to do this 
+project: we want to use the ML method to predict who statistically should be the 
+MVP of this year.
