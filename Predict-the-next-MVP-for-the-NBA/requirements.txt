@@ -1,0 +1,11 @@
+ipykernel
+joblib==1.6.0
+matplotlib
+nba_api==1.12.0
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+seaborn
+streamlit
+xgboost
+requests==2.34.2
